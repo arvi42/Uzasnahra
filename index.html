@@ -8,7 +8,7 @@
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:20px}
 .card{background:var(--card);border-radius:16px;padding:28px;max-width:380px;width:100%;box-shadow:0 2px 16px rgba(0,0,0,.1)}
-h1{font-size:1.3rem;margin:0 0 8px}
+h1{font-size:1.3rem;margin:0 0 18px}
 p{color:var(--mut);margin:0 0 18px;line-height:1.45}
 input{width:100%;font-size:1.3rem;padding:12px;border-radius:10px;border:2px solid var(--mut);background:transparent;color:var(--fg);text-align:center;letter-spacing:.1em}
 input:focus{outline:none;border-color:var(--ac)}
@@ -19,7 +19,6 @@ button:disabled{opacity:.6}
 </style></head><body>
 <div class="card">
 <h1>Zadejte kód</h1>
-<p>Kód je rozměr delší a pak kratší strany papíru A4 (v milimetrech).</p>
 <input id="code" inputmode="numeric" autocomplete="off" placeholder="••• •••" autofocus>
 <button id="go">Odemknout</button>
 <div id="msg"></div>
